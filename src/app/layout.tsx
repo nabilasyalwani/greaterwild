@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "GreaterWild",
-  description: "Great – Rare – Wild",
+  description: `Great – Rare – Wild`,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

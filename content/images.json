@@ -1,0 +1,282 @@
+{
+  "/art/characters/aaly.webp": {
+    "width": 482,
+    "height": 602,
+    "blurDataURL": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAwAgCdASoNABAAA4BaJbACdAYuldDJXug72AD+1cTmAVtzXqr7P83ga6eddhoIz2MNaFVjDvuVR7XnWg3xy2WuCh/GKFJC3SKKPQURc284rsRR2uUzBpGjKh039nyvUcTe2OJWDa/tKLc3kfDWuxGbKwh1dsAA"
+  },
+  "/art/characters/adelicia.webp": {
+    "width": 439,
+    "height": 600,
+    "blurDataURL": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAABwAgCdASoMABAAA4BaJYwCdAYvNnbIPVxxpLgAAP64AgnduzEhfDU/wugHjA6Te5x5CdIr5yjIHav7NTWMxfnEWve5dBfCVSfNXh1/BmkM9aOQ+wE7/psv0QVURtjtpAcI2xyYm6GUHmaRnBoRbKDuzgA="
+  },
+  "/art/characters/adira.webp": {
+    "width": 700,
+    "height": 393,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoQAAkAA4BaJYwCw7ED+hfQ6tN4AAD+TmW3mVvV6vbpoi8vzeSbzvdbrZ5mJlpzROrYVlNsTWa1Oy6b0dMbnG78xYxVeOyfZ80BgAAA"
+  },
+  "/art/characters/agra.webp": {
+    "width": 676,
+    "height": 1200,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAADwAQCdASoJABAAA4BaJbACdAEQDVC6JkAA/lFW3undvjV0ITx7WktAc1MftHwmA0y53ngLMNWv4ZeiHsl6y3AZWJz6TYbrs/9IRprH2UMvYj3zvudv8EAA"
+  },
+  "/art/characters/ankyn.webp": {
+    "width": 480,
+    "height": 720,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoLABAAA4BaJQBOgB9DkQOAAAD+Sveqk+cbsPy6mnhHpSqr3uKAImESS1AiKuaMlOMDqvvewT+8kn+aIeQ0NPhR1npWpD0GkAA="
+  },
+  "/art/characters/brian.webp": {
+    "width": 736,
+    "height": 1097,
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQAgCdASoLABAAA4BaJbACdAYq/dCJHCLM8gAA/C2cewVNPXsSV9DvM8ljoevlA8qPLIpbN64L3cbCadzFPG3jQxJtVeGLjkhO1Ot8QNTTN27m4fkbtCo2W0HBa6IAAAA="
+  },
+  "/art/characters/chandra.webp": {
+    "width": 736,
+    "height": 1103,
+    "blurDataURL": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAABwAgCdASoLABAAA4BaJQBOgMXD5PIpa7Dsj+IAAPa/ceDMbl7p3W9xRhwu87NXfu+oAwSjKyoAjS6Sc5rSpN5IP8Na3R6K9eZtjgD8Np79dsx/qAMUum9xYqUPJpfng7TuhQUawxAteuJhMfTXHrk+PMAAAA=="
+  },
+  "/art/characters/darel.webp": {
+    "width": 736,
+    "height": 736,
+    "blurDataURL": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABwAgCdASoQABAAA4BaJaACdAYtBq5CkHceyZ0AAP6zLniDJxPe2X8499Pgs3GcemKOVrMVHqjWwfY3uk0uvWdYYnMh6DWZdQFOKkMCWKb6VAooIAudfJ9B64Wyqdir1wz9c7AA"
+  },
+  "/art/characters/darren.webp": {
+    "width": 852,
+    "height": 1280,
+    "blurDataURL": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoLABAAA4BaJYwAAudhJRZXAAD+9hDZBdUgLDJ2ScvECBsI+tR0LyH+GTq/uSKXR/NHfj/UDnifMHgA"
+  },
+  "/art/characters/elang.webp": {
+    "width": 736,
+    "height": 1105,
+    "blurDataURL": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQAgCdASoLABAAA4BaJQBOgBulVyXUIiHQAP63ChNVj8adRpyfzHPdvR9N489VvSwbAqdd0JTCeH8ezL7CC48O400c9ZwA/0wnwPE3oKx3Tkpr98Krm/qv3aHjt1iVgM5ctc/7yrTcPXZiigAAAA=="
+  },
+  "/art/characters/ezra.webp": {
+    "width": 700,
+    "height": 700,
+    "blurDataURL": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAACwAgCdASoQABAAA4BaJYwCdAYvhwPr6IVqYk2zTwAA4nGC5nxpamjyvjd+g9eqCAarCK6xwpRtInKS13xtbCZpB41HLycRIpgtTYypSbFH/TbxZVU6qCHKzCnKrwcu/k1nSiLazVNP12SdKX5Qp1g3sBXwjxRsAAA="
+  },
+  "/art/characters/galaxy.webp": {
+    "width": 660,
+    "height": 825,
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoNABAAA4BaJQBdgMXm5MVQ/dyQ0AD+7xT5jaV4JTZ9K0PMR8Xmta6sfMaiup6HDhgsi4OPlQmSiOLBIQzKncImF5R7pAzxYZ/S8x0ri840aRqv5J5lP6iAAAA="
+  },
+  "/art/characters/gerald.webp": {
+    "width": 320,
+    "height": 480,
+    "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADwAQCdASoLABAAA4BaJQBOgBwxQ3AW/EAA/t1M7vdPWVXQ3Ts1DAteuUX5UI6sz58cZZHqMdb7lep1hDg/t92iYmy9Qqo2kn9edEPqW9vLxSfPvyQGRgQjcEgAAA=="
+  },
+  "/art/characters/hizca.webp": {
+    "width": 736,
+    "height": 981,
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAABQAgCdASoMABAAA4BaJbACdH8AF8e9DFdT53gA/u4wZGxV6nmLymj1eOE+9rVuUpitzsGgLfRbj+uCKUHVum61u2TXEawg1cyzkLfWtMdQywqxITNX0L2nHIZ/mKKAAAA="
+  },
+  "/art/characters/jupiter.webp": {
+    "width": 480,
+    "height": 480,
+    "blurDataURL": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABQAgCdASoQABAAA4BaJbACdAEfvPu3vfpxaAAAzfAJW4+vzwv9ynJys/8R+qx6Wx9i21re8n4/H1aUXqAD3YGzOgQRgElVJpesOZs2WYWvek8P3iSeXR5p9m+/irZ1u6bLOcWbBaFJAAAA"
+  },
+  "/art/characters/kimsyel.webp": {
+    "width": 736,
+    "height": 736,
+    "blurDataURL": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQAgCdASoQABAAA4BaJbACdAEfTayPXooIAP5+MoDq2Dp+6TB77RcHOr6Fjy8tENFSUkbxMfziw/t3S6ZuxSKp1uvtfRVhwqP8sv0g0PIEgbwRM8WYMkOn00KkT2DR82ws5yXydleyads4AAA="
+  },
+  "/art/characters/kou.webp": {
+    "width": 720,
+    "height": 520,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAwAA4BaJQBOgMYJiNZPbCEAAP7rMmBmADBr9SLyzeyfas+2euf5QElLpsJa+0G/xlK9RWcXoeUOQY4fGrYq9wxzivOqqIRphV+FTbsJhK8ZFxE/AAAA"
+  },
+  "/art/characters/mama-khrisya.webp": {
+    "width": 500,
+    "height": 750,
+    "blurDataURL": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQAgCdASoLABAAA4BaJZQC7AYwTgf05X3HSAAA/vZJM4G+cbCjWt0dPfbKZYPaKTsnm9vn5Ti08vkoLtmJ2GUu13wIzAhBizyxqq3WpqWtkDOZJvdfjkrq1VF2snCdVnIx4MAA"
+  },
+  "/art/characters/rasty.webp": {
+    "width": 736,
+    "height": 920,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAwAgCdASoNABAAA4BaJZQBTAA4GP1zDy57gAD5SuDAIFfvk5IksNr09htnvA8865JOLCpktTKhJIdRW5y+22cb1Q9gHAqdC0sETZVqUHxUbMT+yVZ+hM1QTQx6AAAA"
+  },
+  "/art/characters/raven.webp": {
+    "width": 750,
+    "height": 936,
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoNABAAA4BaJQBOgB9iw+DZiUgAAP7XiIoWG0pmxy5Xuso+WoNJJcJZtFT/X0GdE+zpKUe9dEc6L+NTvnTZXWtce1wDHem11emoyu3lQzskG1X59Mff0jcAAAA="
+  },
+  "/art/characters/raymond.webp": {
+    "width": 736,
+    "height": 1104,
+    "blurDataURL": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADwAQCdASoLABAAA4BaJbACdADhWIXEgcgA/vXRMXshZ1B5U3bHq6xRuL9I/grHeqQ9Oyoq4pVc2JfjhenQCsQ2Gmzaae67ZnqUh7R8ENAzDaI2YglBlXw719q+gPdLfqe3AAAA"
+  },
+  "/art/characters/reiki.webp": {
+    "width": 600,
+    "height": 400,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAsAA4BaJZwAAsQOrkIINwAA/vc7K1awD5/YPGpEQ0VwEx+vDT3Pq2vttoeeq1gjynrr7xo6fwG+bSE7WrYC2h1rhbyHeJcAAA=="
+  },
+  "/art/characters/rena.webp": {
+    "width": 700,
+    "height": 467,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAsAA4BaJZgCdAEQVB5Vo9IAAP7zN9bXn3xvi0dkKWaT7YlqUWNjosKzpu4NOeyJurtdipYtDy0+kIhIxFazZuekipZPs9b6KopqAAA="
+  },
+  "/art/characters/rivany.webp": {
+    "width": 1066,
+    "height": 1600,
+    "blurDataURL": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAwAgCdASoLABAAA4BaJbAC7AEQzYc3euORwAD+8zhWbjYfAqnWHb+pa7dq10s5ANAVifg3oweCzrZPCH+qXpE1kN6EU3yfNWKGFtdHMNkAQk7mBEJg2OmMyQf2K/MYZZ5hIgMhwEXAAA=="
+  },
+  "/art/characters/ruta.webp": {
+    "width": 540,
+    "height": 583,
+    "blurDataURL": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAwAgCdASoPABAAA4BaJZQAD5IKTTMjdCfUAAD+4pjcxCEJfQ+eDFDfLuTGsZvu8zKB6fhndTkIKT5PD6tOjqMvxRMR3W+QQuUp37d8cfvQjtWvcmb713yIHCa7MEYdyyulmun5panu/cPbk/dTAAAA"
+  },
+  "/art/characters/ryhma.webp": {
+    "width": 300,
+    "height": 250,
+    "blurDataURL": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADwAQCdASoQAA0AA4BaJQBOgB9qKZtl1AAA/uhKGJjX83Pls0eAEXNoLZw2+Yz32ZmfMLzjJ7aIYGrfidiqdlMTaphjFpp/on1PU5cFRuDSYJHwI4Yw/YrqqIrzs9AtIgtf6+AA"
+  },
+  "/art/characters/ryn.webp": {
+    "width": 736,
+    "height": 1104,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAQCdASoLABAAA4BaJZQAAlw/6UbxT8AA/uxZ8rlzMRiLy4rOxNXk3GZqZ8lPXGUkvKXiFVIqfXaTuWWLioerlZlfnErjfM4Od/7S6moO+yiAAAA="
+  },
+  "/art/characters/syikaa.webp": {
+    "width": 500,
+    "height": 750,
+    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoLABAAA4BaJYwCdAEQEKvQEMAA/vM4THotfYEHTX6wj0P0ILnjXncLU1T8rD/8OmRGOjR3T0pStoeuZdFBdn/CoAA="
+  },
+  "/art/characters/yudha.webp": {
+    "width": 720,
+    "height": 883,
+    "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAQAgCdASoNABAAA4BaJQBOgMYJ1acRZt7QAP63ZosaG8jnnuTP4d3PEMjLUQcpa+H6TI98oCAIX+1w1ETe8rgGsWz3wYB/rp2Q2GFojOzLQwGVx2Y0jK5CfryxD34WRc/QAA=="
+  },
+  "/art/characters/zyla.webp": {
+    "width": 464,
+    "height": 464,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAABQAgCdASoQABAAA4BaJYwCdAYuRvukoK3RS6AA/mVvMG/lvM24pSbt/12onvTphfEwewF/DYSoZrOEVLLYsjfZT5Ybzk+1hLyYPWJzuzRedUQz30+JEeIqrO14kAAA"
+  },
+  "/art/stories/season-1/ep-04-01.webp": {
+    "width": 736,
+    "height": 475,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABwAQCdASoQAAoAA4BaJQBOgAp0gAD+1sreqpamMRTLe3bJS5sK0rhvYdXf1srqJfotFGeUcTaTVdTbYiz1BwXtXpUIo7GLaDk/v7vCYKYMQYO0VOEP9dFpAAA="
+  },
+  "/art/stories/season-1/ep-07-01.webp": {
+    "width": 672,
+    "height": 394,
+    "blurDataURL": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAQCdASoQAAkAA4BaJZQAAu1/S5ka6AAA/vYhRCga+Fy4ZApJkp8xgeefQeIejZjTLUAA"
+  },
+  "/art/stories/season-1/ep-07-02.webp": {
+    "width": 473,
+    "height": 473,
+    "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoQABAAA4BaJaQAAubU5Y9MAAD+9owPbmTsUzPLIvYdxEcl1kHYU8pI3cMIFb2OmnSiJVkpaKAAAA=="
+  },
+  "/art/stories/season-1/ep-07-03.webp": {
+    "width": 500,
+    "height": 426,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoQAA4AA4BaJYwAAjrnAdXWAAD+M4D6GXA+KhB1EqGEpZQpVA0P5xWAjMoGbmbYiQfQZFXXsww4V3OO2F/+HxIVpU8h68CEAAA="
+  },
+  "/art/stories/season-1/ep-07-04.webp": {
+    "width": 462,
+    "height": 463,
+    "blurDataURL": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAABwAgCdASoQABAAA4BaJYwCdAYwZ8AKx1v7fXDAAP7vkixAx9pRgha4/DupQHkSxEccbhKN7mAzpKY3uNb25LKNcw1X209viyzCAP53aR3ioSD6yL4KqU2eEgNy7OARqOzFnJ/uWX82hag3YAA="
+  },
+  "/art/stories/season-1/ep-07-05.webp": {
+    "width": 430,
+    "height": 733,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAwAgCdASoJABAAA4BaJYwCdAEfUpZ0V8w0AAD+8byWSz40zje2wbvvdz6d4H8vb5dLa1K4kg3ZqfTd4DPGmBgJZqEq91hi7mAAAA=="
+  },
+  "/art/stories/season-1/ep-07-06.webp": {
+    "width": 638,
+    "height": 370,
+    "blurDataURL": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoQAAkAA4BaJaQAAuMn0SYIAP71oI8NXpiZ9MjjRRsVPEViUDa0JPN3PHkiQkpEL9DwAAAA"
+  },
+  "/art/stories/season-2/ep-01-01.webp": {
+    "width": 463,
+    "height": 741,
+    "blurDataURL": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABQAgCdASoKABAAA4BaJZQCdAYsjwfJ61gKFOgA/k7ZJUpF/lL1Et+elr3RMG8McT94Jtey+05xSvOM/caF7cWDZRj0xtEaRTRJSn/zpffWZcDxya/8Ep/LQRhyHZ/CSdiQAA=="
+  },
+  "/art/stories/season-2/ep-02-01.webp": {
+    "width": 495,
+    "height": 686,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoLABAAA4BaJQBdgB+MexHOmAAA/gu2f1NAEippLDQrbeMKHACem5DhegC8Tce4z2jgFwp8L17er0XVjhtAjtOzqYQ9G4Lixwxrj+4eXFmp5Za4KE0YXAAA"
+  },
+  "/art/stories/season-2/ep-04-01.webp": {
+    "width": 705,
+    "height": 941,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwAQCdASoMABAAA4BaJZACdADWFbQAAP7y28LXeNPOMczOt0flVUOUs27Ldu0LQoD6P/nlg4H5ekYnGkV7sbQnwoccnbKsmaoUAAAA"
+  },
+  "/art/stories/season-2/ep-05-01.webp": {
+    "width": 397,
+    "height": 484,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoNABAAA4BaJaACdAEfSifQEABIAP6CkBwA0r9mXu65N31buRdiVdNuKRETIWUld4U5o/VM3qhlhn0nSUTS05v/C+wGI8Yi54f0oplqg5AAAA=="
+  },
+  "/art/stories/season-2/ep-05-02.webp": {
+    "width": 631,
+    "height": 1122,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoJABAAA4BaJbAC7ACv8IymQADdO3Kz2tvDhF9LSx8HHxF5EE/E4F5/a38s9+n0h5iiaf5mJ0tfi3uZRX2RDFOjH4oAAA=="
+  },
+  "/art/stories/season-2/ep-06-01.webp": {
+    "width": 481,
+    "height": 720,
+    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoLABAAA4BaJZQAAlmy5ZnEAAD+9XtvqfJS2RrGucfnEr5wDSdCMIrQGSGh+ynRgUADRGCTP4bNwJFUcXheQHgA"
+  },
+  "/art/stories/season-2/ep-06-02.webp": {
+    "width": 537,
+    "height": 954,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACwAQCdASoJABAAA4BaJbACdADZddLAAPWb5bU8qxwnORrRc8wIeC79e3JnRcX63yLgkym4YHSjyu1mt95aSiDX53hEQrYFs+97VLxcfboPJvmJVF0gAA=="
+  },
+  "/art/stories/season-2/ep-07-01.webp": {
+    "width": 624,
+    "height": 929,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoLABAAA4BaJQBOgCFaiSlMeGVAAP6Y8LD8vGE2hUVuhHZb7oY08wFEAHt20d+Ly/O8kJS7/yHSI5xWcYUiWWgE2SArTetB8iAAAA=="
+  },
+  "/art/stories/season-2/ep-07-02.webp": {
+    "width": 349,
+    "height": 525,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoLABAAA4BaJZACdACQsSBHwAD3eMZYeCgztnH4reGFtn5cY9aBLUWZqWDl3AUeX1T2W0mOWP6NMEZK2Zdyv/z1D0djwdFC+Z/XREBb1AA="
+  },
+  "/art/stories/season-2/ep-08-01.webp": {
+    "width": 553,
+    "height": 691,
+    "blurDataURL": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAABQAgCdASoNABAAA4BaJYwAD46vRb0/RZzLRAAA/mAKu2K1vM+WKkfpn7tqren4IY3xkrnT2TKuIUo+VRpA3MCstiEidalFPYJlnSLMTdMe4d5K91W2V/EDV8UdkAmItMkHQAAA"
+  },
+  "/art/stories/season-2/ep-10-01.webp": {
+    "width": 510,
+    "height": 808,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoKABAAA4BaJQAAW5Kun3FkAAD+98GFspL4norWd4L0mbsZtcv7mo4cbqndtZJaQMyKTnFB6b6u19mWGMOBbUW2wNKzepP1aPT8VAAA"
+  },
+  "/art/stories/season-2/ep-10-02.webp": {
+    "width": 573,
+    "height": 695,
+    "blurDataURL": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAQAgCdASoNABAAA4BaJYwCsAYtfadQfUgAAP72Spy2vXUuHq/fDFb3CNwNLWKzNGBFxZEHWXSLtQTasFIAvMxs0SgWqz1QaMdoHhosa99rJ+7uCHbfXqhTYx8sm8l8BM1St4iGwAA="
+  },
+  "/art/stories/season-2/ep-10-03.webp": {
+    "width": 788,
+    "height": 1400,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACQAQCdASoJABAAA4BaJQBOgCIii4QA/vPD9idVqKJbsyStuQ/UetXjkYgr+2maKTCajTHLZKLrKsibHW/KgMqMuB02CZTy1BmqgAAA"
+  },
+  "/art/stories/season-2/ep-12-01.webp": {
+    "width": 687,
+    "height": 686,
+    "blurDataURL": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAADwAgCdASoQABAAA4BaJYwCdAYt9ykVJp9YtjbOGkzUAAD+2GggZMzu/ZC/o0o40W74dmHsTHra7XZCSxG8bdLYLrzivnqir+eV/MnKyb6S8Rcug74kRN7gEka+u1fMqmf0pIH2d/fwUjAAqNDiSsmgK4tywmYMrQxz/Xfx4rM/f6NTqJwAAA=="
+  },
+  "/art/stories/season-2/ep-13-01.webp": {
+    "width": 272,
+    "height": 294,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACwAQCdASoPABAAA4BaJQBOgBTg06wAAP716pYLFC8xltfDaek59dr5eaTjS83NwiReOr2uJramQl5M+tqsc9XPy9eiKA7L/ReoapP8WwbtFNEAAAA="
+  },
+  "/art/stories/season-2/ep-13-02.webp": {
+    "width": 504,
+    "height": 897,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAwAgCdASoJABAAA4BaJaQAL4A/tlZOZTHgAAD+618ZSwtX3YMvzs2q/xeKnbFWIiGem2Fh6knQVsA3KJRdKIbv4KwPbyJtMZpyURzgJ97b6lS+SdFUAAAA"
+  },
+  "/art/stories/season-2/ep-14-01.webp": {
+    "width": 531,
+    "height": 941,
+    "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoJABAAA4BaJaQAAu1/SaG6roAA/vnHja00rQHCTvnoWMaxnobuOtpueyWLsf23ESOHZ0v9FsAAAA=="
+  },
+  "/art/stories/season-2/ep-15-01.webp": {
+    "width": 645,
+    "height": 458,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoQAAsAA4BaJQAAU5T8B3UAAAD+3/ePlJZnwQILjy6zoXTkode7UbtJ9C2GgYM5UJTJNAqAmme+OHcw0Ck2L5HuikAb7GMBwAA="
+  },
+  "/art/stories/season-2/ep-17-01.webp": {
+    "width": 512,
+    "height": 288,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQAAkAA4BaJaACdADbqzJBoAD+lQ86upbkT+ZbOKw+IygSbeSwalEq/s7C82njFtKSq4PVWcFhouQfOvRagfNFYL1xexwdd9solij5AAA="
+  }
+}
