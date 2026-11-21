@@ -52,14 +52,12 @@ export async function optimizeImage(
   { maxWidth = 1600, maxHeight = 1600, quality = 78 } = {},
 ) {
   const source = await readFile(input);
-  const pipeline = sharp(source, { failOn: "none" })
-    .rotate()
-    .resize({
-      width: maxWidth,
-      height: maxHeight,
-      fit: "inside",
-      withoutEnlargement: true,
-    });
+  const pipeline = sharp(source, { failOn: "none" }).rotate().resize({
+    width: maxWidth,
+    height: maxHeight,
+    fit: "inside",
+    withoutEnlargement: true,
+  });
 
   const { data, info } = await pipeline
     .clone()

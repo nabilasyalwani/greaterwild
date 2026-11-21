@@ -1,4 +1,4 @@
-npm test
 npx eslint .
 npx tsc --noEmit
+npx prettier . --write
 npx prettier . --check

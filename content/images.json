@@ -149,6 +149,16 @@
     "height": 464,
     "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAABQAgCdASoQABAAA4BaJYwCdAYuRvukoK3RS6AA/mVvMG/lvM24pSbt/12onvTphfEwewF/DYSoZrOEVLLYsjfZT5Ybzk+1hLyYPWJzuzRedUQz30+JEeIqrO14kAAA"
   },
+  "/art/logo/gw-logo-white.webp": {
+    "width": 494,
+    "height": 828,
+    "blurDataURL": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4WAoAAAAQAAAACQAADwAAQUxQSKEAAAAAACSNdSomAREdAB+VtvWimXA1Rg9kJAVGWZ34xGcGLEGFleccLJcdAABXnU75IAAcAwND63028F7AvKAdc9qRRc1eXc+7AAd25U6HmACutwAASf+dJUkAjrEBHiqf/9mMeVIAAAYAm5d0ljCocgAAcv9vAG8LLWcAAFK8DQCzqCTVKQIAZpeQ/5q45DABAAui9asBj5IAAAABAAIBAA1qGgBWUDggGAAAADABAJ0BKgoAEAADgFolpAADcAD+9QgAAA=="
+  },
+  "/art/logo/gw-logo.webp": {
+    "width": 496,
+    "height": 831,
+    "blurDataURL": "data:image/webp;base64,UklGRuAAAABXRUJQVlA4WAoAAAAQAAAACQAADwAAQUxQSKEAAAAAACGHcCYjABAbAByTufakk2s0Qw9hJQRGVpz4wWQFKz6Bk+UbLpgeAABVnU33HgAbBAI/6n8171m9up4ccNiTRM1cX8+7AAZ15UyFlgCutgAASP+dJUgAjbEAHSac/9iKd08AAQYAmpVwli+ncgAAcP9vAGwLLGYAAE66DACyqCbWKQIAYpuV/5e34S0BAAqd86cAjZEAAAABAAAAAAtmFwBWUDggGAAAADABAJ0BKgoAEAADgFolpAADcAD+9eDAAA=="
+  },
   "/art/stories/season-1/ep-04-01.webp": {
     "width": 736,
     "height": 475,
