@@ -1,0 +1,106 @@
+{
+  "places": [
+    {
+      "slug": "orphanage",
+      "title": "The “Orphanage”",
+      "note": "The facility where the thirteen were confined as children.",
+      "aliases": ["panti asuhan", "orphanage"]
+    },
+    {
+      "slug": "safe-house",
+      "title": "GreaterWild Safe House",
+      "note": "Where the family lived together after the escape."
+    },
+    {
+      "slug": "ryn-lab",
+      "title": "Ryn’s Engineering Lab",
+      "note": "[Entry to be written]"
+    },
+    {
+      "slug": "medical-practice",
+      "title": "Travena’s Medical Practice",
+      "note": "[Entry to be written]"
+    }
+  ],
+  "events": [
+    {
+      "slug": "orphanage-massacre",
+      "title": "The Orphanage Massacre",
+      "note": "The tragedy the thirteen escaped from."
+    },
+    {
+      "slug": "season-1-hunt",
+      "title": "The Season 1 Hunt",
+      "note": "A vengeful figure hunts the members one by one."
+    },
+    {
+      "slug": "ryn-year-away",
+      "title": "Ryn’s Year Away",
+      "note": "The absence that sets Season 2 in motion."
+    },
+    {
+      "slug": "reunion",
+      "title": "The Reunion",
+      "note": "[Entry to be written]"
+    }
+  ],
+  "abilities": [
+    {
+      "slug": "ability-ryn",
+      "title": "Kai Rynjuu",
+      "note": "[Ability not yet named]"
+    },
+    {
+      "slug": "ability-zyla",
+      "title": "Zyla Campbell",
+      "note": "[Ability not yet named]"
+    },
+    {
+      "slug": "ability-aaly",
+      "title": "Aaly Marrison",
+      "note": "[Ability not yet named]"
+    },
+    {
+      "slug": "ability-more",
+      "title": "…and ten more",
+      "note": "One entry per member."
+    }
+  ],
+  "artifacts": [
+    {
+      "slug": "communicator",
+      "title": "Encrypted family communicator",
+      "note": "The family’s private channel."
+    },
+    {
+      "slug": "experiment-archive",
+      "title": "Facility experiment archive",
+      "note": "Records from the old “orphanage”."
+    },
+    {
+      "slug": "signature-objects",
+      "title": "Signature objects",
+      "note": "One item belonging to each member. [To be listed]"
+    }
+  ],
+  "mysteries": [
+    {
+      "slug": "who-ran-the-orphanage",
+      "title": "Who was behind the orphanage?",
+      "note": "The mastermind was never revealed.",
+      "runes": "ᚹᚺᛟ ᚱᚨᚾ ᛏᚺᛖ ᛟᚱᛈᚺᚨᚾᚨᚷᛖ"
+    },
+    {
+      "slug": "where-were-they-born",
+      "title": "Where, and when, were the thirteen born?",
+      "note": "Recorded in the lost archive.",
+      "runes": "ᚹᚺᛖᚱᛖ ᚹᛖᚱᛖ ᚦᛖᛃ ᛒᛟᚱᚾ"
+    },
+    {
+      "slug": "after-episode-17",
+      "title": "What became of them after Episode 17?",
+      "note": "Their lives continue beyond the last page.",
+      "runes": "ᚨᚠᛏᛖᚱ ᛖᛈᛁᛊᛟᛞᛖ ᛊᛖᚹᛖᚾᛏᛖᛖᚾ"
+    }
+  ]
+}

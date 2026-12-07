@@ -1,0 +1,74 @@
+{
+  "name": "Ainun Nabila Ramadhani",
+  "aka": "Inun · Ryn · Author of GreaterWild",
+  "intro": "She began building this universe in 2021 and wrote thirteen lives into being. The story rests at Episode 17. Everything she made is kept here, whole.",
+  "portrait": null,
+  "biography": {
+    "title": "The girl who built an archive",
+    "paragraphs": [
+      "[ Biodata penulis: tempat dan tanggal lahir, sekolah atau kampus, bagaimana ia mulai menulis. ]",
+      "[ Perjalanan menciptakan semesta GreaterWild sejak 2021: dari halaman HTML pertama hingga Season 2. ]"
+    ],
+    "timeline": [
+      {
+        "label": "2021",
+        "text": "The first pages of GreaterWild",
+        "color": "#F4F4C7"
+      },
+      {
+        "label": "Season 1",
+        "text": "Seven episodes of fantasy thriller",
+        "color": "#54F9FB"
+      },
+      {
+        "label": "Season 2",
+        "text": "Seventeen episodes of drama",
+        "color": "#5F9AC0"
+      },
+      {
+        "label": "Episode 17",
+        "text": "Where the story rests",
+        "color": "#54F9FB"
+      }
+    ],
+    "facts": [
+      { "label": "Hobbies", "value": "[ Hobby ] · [ Hobby ]" },
+      { "label": "Favorite things", "value": "[ Favorite ]" },
+      { "label": "Little-known fact", "value": "[ Something few knew ]" }
+    ]
+  },
+  "photos": [
+    { "src": null, "caption": "[ caption · year ]", "size": "large" },
+    { "src": null, "caption": null, "size": "small" },
+    { "src": null, "caption": null, "size": "small" },
+    { "src": null, "caption": "[ caption · year ]", "size": "wide" },
+    { "src": null, "caption": null, "size": "small" },
+    { "src": null, "caption": "[ caption · year ]", "size": "wide" },
+    { "src": null, "caption": null, "size": "small" }
+  ],
+  "quotes": [
+    {
+      "text": "[ Kutipan favorit dari ceritanya ]",
+      "source": "— [ SEASON · EPISODE ]"
+    },
+    { "text": "[ Kutipan favorit kedua ]", "source": "— [ SEASON · EPISODE ]" },
+    { "text": "[ Kutipan favorit ketiga ]", "source": "— [ SEASON · EPISODE ]" }
+  ],
+  "friends": [
+    {
+      "quote": "[ A friend’s perspective on Inun ]",
+      "name": "[ Friend’s name ]",
+      "relation": "[ how they knew her ]"
+    },
+    {
+      "quote": "[ A friend’s perspective on Inun ]",
+      "name": "[ Friend’s name ]",
+      "relation": "[ how they knew her ]"
+    },
+    {
+      "quote": "[ A friend’s perspective on Inun ]",
+      "name": "[ Friend’s name ]",
+      "relation": "[ how they knew her ]"
+    }
+  ]
+}

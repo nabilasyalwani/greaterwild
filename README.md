@@ -1,36 +1,134 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# GreaterWild
 
-## Getting Started
+The website for **GreaterWild**, a story Inun began writing in 2021 about thirteen friends. The site has:
 
-First, run the development server:
+- **Stories:** every season and episode, with a reader built for long chapters (text size, reading fonts and themes, auto-scroll).
+- **Encyclopedia:** the thirteen, the supporting cast, and the places, events, abilities, artifacts and mysteries of the world.
+- **In Memoriam:** a page for Inun, with a message wall where readers can leave a note.
+
+Built with Next.js 16 (App Router, Cache Components), React 19, Tailwind CSS v4, GSAP, Motion and Lenis. Firebase is used only for the message wall.
+
+---
+
+## Getting started
+
+You need **Node.js 20 or newer**.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open <http://localhost:3000>.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The message wall works without any setup. It runs in a **preview mode** that keeps messages in memory and saves nothing. To connect it to Firebase, see [Message wall setup](#message-wall-setup-firebase).
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Scripts
 
-## Learn More
+| Command          | What it does                                                                 |
+| ---------------- | ---------------------------------------------------------------------------- |
+| `npm run dev`    | Start the development server                                                 |
+| `npm run build`  | Build the production site (every page is built ahead of time)                |
+| `npm run start`  | Serve the production build                                                   |
+| `npm run lint`   | Run ESLint, including the architecture rules                                 |
+| `npm run images` | Optimise images in `public/` and update `content/images.json` (sizes + blur) |
 
-To learn more about Next.js, take a look at the following resources:
+A pre-commit hook (Husky) runs ESLint, the TypeScript check and Prettier before each commit.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Project layout
 
-## Deploy on Vercel
+```
+content/            the story itself: episodes, characters, seasons, encyclopedia
+public/             art, logo, fonts
+src/
+  app/              routes and pages
+  widgets/          big page sections (hero, reader, message wall…)
+  features/         things a visitor does (reader settings, like a message…)
+  entities/         the story's nouns (character, season, episode…)
+  shared/           generic tools and UI pieces
+docs/
+  ARCHITECTURE.md   how the code is organised, and where new code goes
+firestore.rules     security rules for the message wall
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Imports only point **downward** through the layers (`app → widgets → features → entities → shared`), and ESLint enforces this.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+**Before changing code, read [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).** It explains each layer, how a page is built, the rules ESLint enforces, and step-by-step recipes for common changes.
+
+> This project uses Next.js 16, which differs from older versions in several places. Check the guides in `node_modules/next/dist/docs/` before relying on older Next.js habits (see [AGENTS.md](AGENTS.md)).
+
+---
+
+## Editing the content
+
+Everything visitors read lives in [`content/`](content). Pages are rebuilt from these files, so **most edits need no code changes**.
+
+### Add an episode
+
+Create `content/season-N/ep-NN.md`:
+
+```markdown
+---
+season: 2
+episode: 18
+label: "EP 18"
+title: null
+source: ""
+drive: ""
+---
+
+The first paragraph of the episode…
+
+![](/art/stories/some-image.webp)
+
+The story continues…
+```
+
+- Use one blank line between paragraphs.
+- To link to an encyclopedia entry with a tooltip, write `[[slug]]` or `[[slug|shown text]]`.
+- The episode appears automatically in the season page, the chapter list and the reader's next/previous links.
+
+### Characters, seasons and the encyclopedia
+
+| File                        | Holds                                                                  |
+| --------------------------- | ---------------------------------------------------------------------- |
+| `content/characters.json`   | Every character: name, number, role, partner, accent colour, art, bio… |
+| `content/seasons.json`      | Season titles, genre, colours, cover art, blurb                        |
+| `content/encyclopedia.json` | Places, events, abilities, artifacts and mysteries                     |
+| `content/memoriam.json`     | The In Memoriam text, photographs and quotes                           |
+| `content/images.json`       | Generated by `npm run images`; don't edit by hand                      |
+
+After adding new art to `public/`, run `npm run images` so the site knows its size and can show a blurred preview while it loads.
+
+---
+
+## Message wall setup (Firebase)
+
+1. Create a Firebase project and a **web app** in it. Turn on **Firestore**.
+2. Copy `.env.example` to `.env.local` and fill in the values from _Firebase console → Project settings_.
+3. Optional but recommended: create a **reCAPTCHA v3** key, turn on **App Check** in Firebase, and put the site key in `NEXT_PUBLIC_RECAPTCHA_SITE_KEY`. This blocks spam bots. On `localhost`, App Check uses a debug token instead: the browser console prints one the first time, and you register it under _App Check → Manage debug tokens_.
+4. Deploy the security rules:
+
+   ```bash
+   firebase deploy --only firestore:rules
+   ```
+
+The rules allow exactly two things: posting a valid message, and adding one like. Nobody can edit or delete messages from the website. Remove unwanted messages in the Firebase console.
+
+---
+
+## Deploying
+
+The site builds to static pages, so it can be hosted on Vercel or any host that runs Next.js. Set the same `NEXT_PUBLIC_*` variables in the host's environment settings for the message wall to work in production.
+
+---
+
+## Known issues
+
+- An unknown address such as `/stories/season-9` shows the "not found" page but returns HTTP status 200 instead of 404. This is a side effect of Next.js Cache Components.
+- Some placeholder text in `content/memoriam.json` still needs the real words.
+- There are no automated tests yet.
+
+See [docs/ARCHITECTURE.md § 8](docs/ARCHITECTURE.md#8-is-this-the-best-architecture-an-honest-assessment) for the full list and suggested improvements.

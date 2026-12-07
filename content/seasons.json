@@ -1,0 +1,28 @@
+[
+  {
+    "slug": "season-1",
+    "number": 1,
+    "roman": "I",
+    "title": "Season One",
+    "genre": "Fantasy thriller",
+    "accent": "#54F9FB",
+    "tint": "rgba(34,69,129,0.35)",
+    "teaser": "Peace and success, until someone full of vengeance begins hunting them one by one.",
+    "blurb": "The thirteen live in peace and success, until someone full of vengeance begins hunting them one by one.",
+    "art": "/art/stories/season-1/ep-07-01.webp",
+    "drive": ""
+  },
+  {
+    "slug": "season-2",
+    "number": 2,
+    "roman": "II",
+    "title": "Season Two",
+    "genre": "Drama",
+    "accent": "#FA756A",
+    "tint": "rgba(250,117,106,0.25)",
+    "teaser": "A year after Ryn left, careers and new loves pull them apart. Then Ryn returns.",
+    "blurb": "One year after Ryn left: careers, new loves, tangled hearts. Then Ryn suddenly returns. Can the family be whole again?",
+    "art": "/art/stories/season-2/ep-01-01.webp",
+    "drive": ""
+  }
+]
